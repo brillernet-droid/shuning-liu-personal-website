@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Warm Companion · Frontend Demo</title>
+    <style>
+      :root { color-scheme: dark; font-family: Inter, "Noto Sans SC", system-ui, sans-serif; }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-width: 320px; color: #f5edff; background: #0d0715; }
+      header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px 5vw; border-bottom: 1px solid rgba(255, 162, 234, .22); background: rgba(13, 7, 21, .82); backdrop-filter: blur(18px); }
+      header strong { letter-spacing: .02em; }
+      header a { color: #ff9de9; text-decoration: none; font-size: 13px; }
+      main { width: min(1180px, 90vw); margin: 0 auto; padding: 80px 0 120px; }
+      .eyebrow { color: #ff9de9; font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .15em; }
+      h1 { max-width: 740px; margin: 18px 0 20px; font-size: clamp(42px, 7vw, 92px); line-height: .98; letter-spacing: -.07em; }
+      .intro { max-width: 620px; color: #cbb9d3; font-size: 17px; line-height: 1.8; }
+      .screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 64px; }
+      figure { margin: 0; padding: 12px; border: 1px solid rgba(255, 162, 234, .24); border-radius: 18px; background: linear-gradient(145deg, rgba(255, 153, 231, .11), rgba(255, 255, 255, .03)); }
+      figure img { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: 10px; object-fit: cover; }
+      figcaption { padding: 16px 4px 3px; color: #dccbe4; font-size: 13px; line-height: 1.6; }
+      figcaption strong { display: block; margin-bottom: 4px; color: #fff7ff; }
+      @media (max-width: 760px) { main { padding-top: 54px; } .screens { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <header><strong>WARM COMPANION / FRONTEND DEMO</strong><a href="/">Back to portfolio ↗</a></header>
+    <main>
+      <p class="eyebrow">PRIVATE INTERVIEW PROTOTYPE · UI CAPTURE</p>
+      <h1>Turn care-companion service<br />into a path people can confirm.</h1>
+      <p class="intro">This frontend demo for Warm Companion comes from a local prototype. It shows three key moments—service entry, request confirmation, and progress tracking. The project is a private interview prototype with no public service endpoint.</p>
+      <section class="screens" aria-label="Warm Companion frontend screenshots">
+        <figure><img src="./assets/home.png" alt="Warm Companion home and service entry" /><figcaption><strong>01 / Home &amp; service entry</strong>Collect needs from service type and user status.</figcaption></figure>
+        <figure><img src="./assets/request.png" alt="Warm Companion request and confirmation" /><figcaption><strong>02 / Request &amp; confirmation</strong>Turn time, location, and risk prompts into confirmable fields.</figcaption></figure>
+        <figure><img src="./assets/progress.png" alt="Warm Companion service progress" /><figcaption><strong>03 / My service &amp; progress</strong>Keep the service traceable through status feedback and human checkpoints.</figcaption></figure>
+      </section>
+    </main>
+  </body>
+</html>

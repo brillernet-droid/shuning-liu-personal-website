@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">PDF Finder research CLI cover</title>
+  <desc id="desc">A dark research tool interface with a terminal, DOI resolver, SQLite index and search results.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#130c25"/><stop offset=".6" stop-color="#25154a"/><stop offset="1" stop-color="#632369"/></linearGradient>
+    <linearGradient id="terminal" x1="0" x2="1"><stop stop-color="#0a0916"/><stop offset="1" stop-color="#171129"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1330" cy="210" r="290" fill="#ff8de9" opacity=".12"/>
+  <path d="M100 765 C360 590 560 820 790 690 S1170 440 1540 610" fill="none" stroke="#eeb7ff" stroke-opacity=".3" stroke-width="2"/>
+  <rect x="74" y="64" width="1452" height="772" rx="18" fill="#0b0815" fill-opacity=".72" stroke="#efb2f2" stroke-opacity=".33"/>
+  <text x="115" y="131" fill="#fceeff" font-family="Arial, sans-serif" font-size="20" letter-spacing="4">RESEARCH INFRA / CLI TOOL</text>
+  <text x="115" y="207" fill="#ffffff" font-family="Arial, sans-serif" font-size="68" font-weight="700">PDF Finder</text>
+  <text x="115" y="257" fill="#dfc8e5" font-family="Arial, sans-serif" font-size="22">TURN PUBLIC PDF DISCOVERY, PARSING, INDEXING, AND DOWNLOAD INTO A REUSABLE CLI WORKFLOW.</text>
+  <rect x="115" y="320" width="840" height="385" rx="15" fill="url(#terminal)" stroke="#e9a6e7" stroke-opacity=".35"/>
+  <g font-family="monospace" font-size="23">
+    <text x="150" y="368" fill="#ff9be9">$</text><text x="182" y="368" fill="#f5eaf8">python3 pdf_finder.py crawl research.org --depth 2</text>
+    <text x="150" y="424" fill="#8ae0c4">✓</text><text x="182" y="424" fill="#c9bdd1">public links discovered</text><text x="656" y="424" fill="#ffaddf">237</text>
+    <text x="150" y="481" fill="#8ae0c4">✓</text><text x="182" y="481" fill="#c9bdd1">SQLite index updated</text><text x="656" y="481" fill="#ffaddf">01</text>
+    <text x="150" y="538" fill="#8ae0c4">✓</text><text x="182" y="538" fill="#c9bdd1">DOI / URL resolver</text><text x="656" y="538" fill="#ffaddf">16</text>
+    <text x="150" y="595" fill="#f0c467">!</text><text x="182" y="595" fill="#c9bdd1">paywall / login detected</text><text x="656" y="595" fill="#f0c467">STOP</text>
+    <text x="150" y="662" fill="#ff9be9">$</text><text x="182" y="662" fill="#f5eaf8">search "exercise recovery" --limit 10</text>
+  </g>
+  <g transform="translate(1017 320)">
+    <rect width="445" height="112" rx="14" fill="#ff9de9" fill-opacity=".12" stroke="#ff9de9" stroke-opacity=".5"/>
+    <text x="28" y="39" fill="#ffacef" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">INDEX</text>
+    <text x="28" y="82" fill="#ffffff" font-family="Arial, sans-serif" font-size="28" font-weight="700">SQLite / local first</text>
+    <rect y="136" width="445" height="112" rx="14" fill="#ffffff" fill-opacity=".06" stroke="#d6b1df" stroke-opacity=".35"/>
+    <text x="28" y="175" fill="#ffacef" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">RESOLVE</text>
+    <text x="28" y="218" fill="#ffffff" font-family="Arial, sans-serif" font-size="28" font-weight="700">DOI / public PDF</text>
+    <rect y="272" width="445" height="112" rx="14" fill="#f0c467" fill-opacity=".1" stroke="#f0c467" stroke-opacity=".46"/>
+    <text x="28" y="311" fill="#f0c467" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">GUARDRAIL</text>
+    <text x="28" y="354" fill="#ffffff" font-family="Arial, sans-serif" font-size="28" font-weight="700">robots / paywall aware</text>
+  </g>
+  <text x="115" y="786" fill="#d0b7d7" font-family="monospace" font-size="16" letter-spacing="3">PUBLIC SOURCE ONLY · SEARCH · CRAWL · DOWNLOAD · AUDITABLE LIMITS</text>
+</svg>
